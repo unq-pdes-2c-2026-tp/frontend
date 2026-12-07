@@ -13,7 +13,8 @@ test("Comprar paquete de Puerto Iguazú", async ({ page }) => {
   await expect(page.getByRole("heading", { name: "Paquetes" })).toBeVisible();
   await page
     .getByRole("article")
-    .filter({ hasText: "Puerto Iguazú te espera" })
+    .filter({ hasText: "Puerto Iguazú" })
+    .first()
     .getByRole("button")
     .click();
 
