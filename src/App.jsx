@@ -6,7 +6,7 @@ import Packages from "./components/packages/Packages";
 import PackageDetail from "./components/packages/PackageDetail";
 import Favorites from "./components/packages/Favorites";
 import Purchases from "./components/packages/Purchases";
-import Login from "./components/Login";
+import LoginNuevo from "./components/LoginNuevo";
 import Profile from "./components/Profile";
 import Register from "./components/Register";
 import { Agencies } from "./components/admin/Agencies";
@@ -31,7 +31,7 @@ const App = () => {
       <BrowserRouter>
         <Routes>
           <Route element={<PublicRoute />}>
-            <Route path={ROUTES.LOGIN} element={<Login />} />
+            <Route path={ROUTES.LOGIN} element={<LoginNuevo />} />
             <Route path={ROUTES.REGISTER} element={<Register />} />
           </Route>
 
