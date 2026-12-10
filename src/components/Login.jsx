@@ -64,7 +64,7 @@ const Login = () => {
 
       <section className="login-layout">
         <div className="login-intro">
-          <p className="login-eyebrow">Bienvenido de nuevo</p>
+          <p className="login-eyebrow">Bienvenido a bordo!</p>
           <h1>Ingresá a tu cuenta</h1>
           <p>
             Gestioná tus viajes y encontrá nuevas propuestas de nuestras
